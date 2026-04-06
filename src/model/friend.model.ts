@@ -1,9 +1,9 @@
-export interface Friend{
-    id:string;
-    name:string;
-    email:string;
-    phone:string;
-    // createdAt:string;
-    // updatedAt:string;
-    balance:number;
+import type { Row } from "../db/db.js";
+
+export interface iFriend extends Row {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  balance: number;
 }

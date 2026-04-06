@@ -1,5 +1,5 @@
-import type { ValidatorFn } from "../../../presentation/interaction.manager.js";
+import type { ValidatorFn } from "./validator.type.js";
 
-export const numberValidator: ValidatorFn = (inout: string) => {
-    return !isNaN(+inout);
-}
+export const numberValidator: ValidatorFn = (input: string) => {
+  return !isNaN(+input);
+};
